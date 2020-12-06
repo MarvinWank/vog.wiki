@@ -1,1 +1,1 @@
-Welcome to the vog wiki!
+# vog Documentation
